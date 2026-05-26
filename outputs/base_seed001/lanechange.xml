@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-25T12:38:45.511146+02:00 by Eclipse SUMO sumo 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="config/../net/corridor.net.xml"/>
+        <route-files value="config/../demand/generated_base.rou.xml"/>
+        <additional-files value="config/../outputs/base_seed001/detectors.add.xml,config/../additional/visual.add.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="config/../outputs/base_seed001/queue.xml"/>
+        <summary-output value="config/../outputs/base_seed001/summary.xml"/>
+        <tripinfo-output value="config/../outputs/base_seed001/tripinfo.xml"/>
+        <personinfo-output value="config/../outputs/base_seed001/personinfo.xml"/>
+        <lanechange-output value="config/../outputs/base_seed001/lanechange.xml"/>
+        <collision-output value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\base_seed001\collisions.xml"/>
+        <statistic-output value="config/../outputs/base_seed001/statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="14400"/>
+        <step-length value="0.20"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <lateral-resolution value="0.20"/>
+        <ignore-route-errors value="false"/>
+        <collision.action value="warn"/>
+        <time-to-teleport value="-1"/>
+        <pedestrian.model value="striping"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <xml-validation value="never"/>
+        <aggregate-warnings value="1"/>
+        <message-log value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\base_seed001\sumo_messages.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <ssm_device>
+        <device.ssm.probability value="1"/>
+        <device.ssm.measures value="TTC PET DRAC"/>
+        <device.ssm.thresholds value="3.0 5.0 3.0"/>
+        <device.ssm.range value="50"/>
+        <device.ssm.file value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\base_seed001\ssm.xml"/>
+        <device.ssm.write-positions value="true"/>
+    </ssm_device>
+
+    <traci_server>
+        <remote-port value="39735"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<lanechanges>
+</lanechanges>

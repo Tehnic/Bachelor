@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<routes>
+    <vType id="carUrban" vClass="passenger" carFollowModel="IDM" laneChangeModel="SL2015" length="4.60" width="1.80" maxSpeed="13.89" accel="2.00" decel="4.50" emergencyDecel="7.50" apparentDecel="4.50" tau="1.00" minGap="2.00" sigma="0.50" speedFactor="normc(1.00,0.08,0.75,1.15)" lcStrategic="1.00" lcCooperative="0.50" lcSpeedGain="0.60" lcKeepRight="0.50" />
+    <vType id="bikeCommuter" vClass="bicycle" carFollowModel="EIDM" laneChangeModel="SL2015" length="1.80" width="0.65" maxSpeed="5.80" desiredMaxSpeed="5.80" accel="1.00" decel="1.80" emergencyDecel="3.00" tau="0.90" actionStepLength="0.20" minGap="0.60" speedFactor="normc(1.00,0.10,0.85,1.15)" minGapLat="0.35" maxSpeedLat="1.00" latAlignment="right" lcSublane="1.00" lcCooperative="0.60" />
+    <vType id="bikeEbike" vClass="bicycle" carFollowModel="EIDM" laneChangeModel="SL2015" length="1.80" width="0.68" maxSpeed="6.94" desiredMaxSpeed="7.20" accel="0.85" decel="2.00" emergencyDecel="3.20" tau="0.80" actionStepLength="0.20" minGap="0.60" speedFactor="normc(1.00,0.08,0.90,1.12)" minGapLat="0.35" maxSpeedLat="1.10" latAlignment="right" lcSublane="1.00" lcCooperative="0.50" />
+    <vType id="bikeSport" vClass="bicycle" carFollowModel="EIDM" laneChangeModel="SL2015" length="1.80" width="0.40" maxSpeed="8.33" desiredMaxSpeed="9.00" accel="1.10" decel="1.80" emergencyDecel="3.50" tau="0.80" actionStepLength="0.20" minGap="0.50" speedFactor="normc(1.00,0.12,0.85,1.20)" minGapLat="0.35" maxSpeedLat="1.25" latAlignment="right" lcSublane="1.20" lcCooperative="0.40" />
+    <vType id="bikeCargo" vClass="bicycle" carFollowModel="EIDM" laneChangeModel="SL2015" length="2.20" width="0.85" maxSpeed="4.80" desiredMaxSpeed="5.00" accel="0.60" decel="1.50" emergencyDecel="2.50" tau="1.40" actionStepLength="0.20" minGap="0.90" speedFactor="normc(1.00,0.08,0.80,1.10)" minGapLat="0.35" maxSpeedLat="0.70" latAlignment="right" lcSublane="0.60" lcCooperative="0.80" />
+    <vType id="pedAdult" vClass="pedestrian" length="0.30" width="0.50" maxSpeed="1.40" speedFactor="normc(1.00,0.10,0.75,1.25)" />
+    <vTypeDistribution id="bikeMix" vTypes="bikeCommuter bikeEbike bikeSport bikeCargo" probabilities="0.6 0.2 0.1 0.1" />
+    <route id="rCarWE" edges="cww15 w15j1w j1wj1 j1j1e j1eaW aWrW rWrS rSrE rEaE aEj3w j3wj3 j3j3e j3ee15 e15ce" />
+    <route id="rCarEW" edges="cee15 e15j3e j3ej3 j3j3w j3waE aErE rErN rNrW rWaW aWj1e j1ej1 j1j1w j1ww15 w15cw" />
+    <route id="rCarJ1NS" edges="n1j1 j1s1" />
+    <route id="rCarJ1SN" edges="s1j1 j1n1" />
+    <route id="rCarJ3NS" edges="n3j3 j3s3" />
+    <route id="rCarJ3SN" edges="s3j3 j3n3" />
+    <route id="rCarN2S2" edges="n2aN aNrN rNrW rWrS rSaS aSs2" />
+    <route id="rCarS2N2" edges="s2aS aSrS rSrE rErN rNaN aNn2" />
+    <route id="rCarWEtoS1" edges="cww15 w15j1w j1wj1 j1s1" />
+    <route id="rCarEWtoN3" edges="cee15 e15j3e j3ej3 j3n3" />
+    <route id="rCarN2toE" edges="n2aN aNrN rNrW rWrS rSrE rEaE aEj3w j3wj3 j3j3e j3ee15 e15ce" />
+    <route id="rCarS2toW" edges="s2aS aSrS rSrE rErN rNrW rWaW aWj1e j1ej1 j1j1w j1ww15 w15cw" />
+    <route id="rBikeWE" edges="cww15 w15j1w j1wj1 j1j1e j1eaW aWcW cWcS cScE cEaE aEj3w j3wj3 j3j3e j3ee15 e15ce" />
+    <route id="rBikeEW" edges="cee15 e15j3e j3ej3 j3j3w j3waE aEcE cEcN cNcW cWaW aWj1e j1ej1 j1j1w j1ww15 w15cw" />
+    <route id="rBikeParkWE" edges="gWg450 g450gM gMg1350 g1350gE" />
+    <route id="rBikeParkEW" edges="gEg1350 g1350gM gMg450 g450gW" />
+    <route id="rBikeParkToJ1" edges="g450n1 n1j1 j1j1e j1eaW aWcW cWcS cScE cEaE aEj3w j3wj3 j3j3e j3ee15 e15ce" />
+    <route id="rBikeParkToJ3" edges="g1350n3 n3j3 j3j3w j3waE aEcE cEcN cNcW cWaW aWj1e j1ej1 j1j1w j1ww15 w15cw" />
+    <flow id="carWE" type="carUrban" route="rCarWE" begin="0" end="14400" vehsPerHour="620" departLane="best" departSpeed="max" />
+    <flow id="carEW" type="carUrban" route="rCarEW" begin="0" end="14400" vehsPerHour="620" departLane="best" departSpeed="max" />
+    <flow id="carJ1NS" type="carUrban" route="rCarJ1NS" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="carJ1SN" type="carUrban" route="rCarJ1SN" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="carJ3NS" type="carUrban" route="rCarJ3NS" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="carJ3SN" type="carUrban" route="rCarJ3SN" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="carN2S2" type="carUrban" route="rCarN2S2" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="carS2N2" type="carUrban" route="rCarS2N2" begin="0" end="14400" vehsPerHour="109.412" departLane="best" />
+    <flow id="turnWEtoS1" type="carUrban" route="rCarWEtoS1" begin="0" end="14400" vehsPerHour="72.941" departLane="best" />
+    <flow id="turnEWtoN3" type="carUrban" route="rCarEWtoN3" begin="0" end="14400" vehsPerHour="72.941" departLane="best" />
+    <flow id="turnN2toE" type="carUrban" route="rCarN2toE" begin="0" end="14400" vehsPerHour="54.706" departLane="best" />
+    <flow id="turnS2toW" type="carUrban" route="rCarS2toW" begin="0" end="14400" vehsPerHour="54.706" departLane="best" />
+    <flow id="bikeWE" type="bikeMix" route="rBikeWE" begin="0" end="14400" vehsPerHour="620" departLane="best" departSpeed="max" />
+    <flow id="bikeEW" type="bikeMix" route="rBikeEW" begin="0" end="14400" vehsPerHour="620" departLane="best" departSpeed="max" />
+    <flow id="bikeParkWE" type="bikeMix" route="rBikeParkWE" begin="0" end="14400" vehsPerHour="238.462" departLane="best" departSpeed="max" />
+    <flow id="bikeParkEW" type="bikeMix" route="rBikeParkEW" begin="0" end="14400" vehsPerHour="238.462" departLane="best" departSpeed="max" />
+    <flow id="bikeParkToJ1" type="bikeMix" route="rBikeParkToJ1" begin="0" end="14400" vehsPerHour="119.231" departLane="best" departSpeed="max" />
+    <flow id="bikeParkToJ3" type="bikeMix" route="rBikeParkToJ3" begin="0" end="14400" vehsPerHour="119.231" departLane="best" departSpeed="max" />
+    <personFlow id="pedJ1NS" type="pedAdult" begin="0" end="14400" personsPerHour="240.0">
+        <walk from="n1j1" to="j1s1" />
+    </personFlow>
+    <personFlow id="pedJ3NS" type="pedAdult" begin="0" end="14400" personsPerHour="240.0">
+        <walk from="n3j3" to="j3s3" />
+    </personFlow>
+    <personFlow id="pedJ1EWcross" type="pedAdult" begin="0" end="14400" personsPerHour="360.0">
+        <walk from="j1wj1" to="j1j1e" />
+    </personFlow>
+    <personFlow id="pedJ3EWcross" type="pedAdult" begin="0" end="14400" personsPerHour="360.0">
+        <walk from="j3wj3" to="j3j3e" />
+    </personFlow>
+    <personFlow id="pedV20WE" type="pedAdult" begin="0" end="14400" personsPerHour="240.0">
+        <walk edges="gWg450 g450gM gMg1350 g1350gE" />
+    </personFlow>
+    <personFlow id="pedV20EW" type="pedAdult" begin="0" end="14400" personsPerHour="240.0">
+        <walk edges="gEg1350 g1350gM gMg450 g450gW" />
+    </personFlow>
+    <personFlow id="pedV32Loop" type="pedAdult" begin="0" end="14400" personsPerHour="80.0">
+        <walk edges="pSpW pWpN pNpE pEpS pSpW" />
+    </personFlow>
+    <personFlow id="pedN2S2ViaRoundabout" type="pedAdult" begin="0" end="14400" personsPerHour="60.0">
+        <walk edges="n2aN n2pN pNpE pEpS pSs2 aSs2" />
+    </personFlow>
+    <personFlow id="pedV32WestArm" type="pedAdult" begin="0" end="14400" personsPerHour="50.0">
+        <walk edges="j1eaW aWpW pWpS pSpE pEpN pNpW pWaW" />
+    </personFlow>
+</routes>

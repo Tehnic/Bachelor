@@ -1,0 +1,52 @@
+***Starting server on port 6157 ***
+Loading net-file from 'config/../net/corridor.net.xml' ... done (11ms).
+Loading additional-files from 'config/../outputs/v20_peak_seed001/detectors.add.xml' ... done (6ms).
+Loading additional-files from 'config/../additional/visual.add.xml' ... done (0ms).
+Loading route-files incrementally from 'config/../demand/generated_v20_peak.rou.xml'
+Loading done.
+Simulation version 1.26.0 started with time: 0.00.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.trajectories'. Using default of '0'.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.extratime'. Using default of '5.00'.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.geo'. Using default of '0'.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.write-lane-positions'. Using default of '0'.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.exclude-conflict-types'. Using default of ''.
+Vehicle 'carWE.0' does not supply vehicle parameter 'device.ssm.mdrac.prt'. Using default of '1.00'.
+Simulation ended at time: 14400.00.
+Reason: TraCI requested termination.
+Performance:
+ Duration: 911.33s
+ TraCI-Duration: 36.02s
+ Real time factor: 15.801
+ UPS: 25025.593307
+ UPS-Persons: 14989.192742
+Vehicles:
+ Inserted: 15440 (Loaded: 16436)
+ Running: 313
+ Waiting: 996
+ Teleports: 0 (Collisions: 200)
+ Emergency Braking: 1814
+Persons:
+ Inserted: 7480
+ Running: 194
+Statistics (avg of 7494):
+ RouteLength: 1266.37
+ Speed: 6.80
+ Duration: 244.46
+ WaitingTime: 85.19
+ TimeLoss: 134.78
+ DepartDelay: 534.50
+Bike Statistics (avg of 7633):
+ RouteLength: 1650.84
+ Speed: 4.73
+ Duration: 350.01
+ WaitingTime: 17.18
+ TimeLoss: 47.96
+ DepartDelay: 0.10
+Pedestrian Statistics (avg of 7286 walks):
+ RouteLength: 441.62
+ Duration: 365.53
+ TimeLoss: 47.30
+DijkstraRouter answered 429925 queries and explored 24.73 edges on average.
+DijkstraRouter spent 1.65s answering queries (0.00ms on average).
+DijkstraRouter answered 4800 queries and explored 39.47 edges on average.
+DijkstraRouter spent 0.05s answering queries (0.01ms on average).

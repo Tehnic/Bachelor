@@ -1,0 +1,5 @@
+# Python deps for sim/ (TraCI + analysis/plots). Match SUMO 1.26 when possible.
+traci>=1.26.0,<1.27
+matplotlib>=3.7
+pandas>=2.0
+numpy>=1.24

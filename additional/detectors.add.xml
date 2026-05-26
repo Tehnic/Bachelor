@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+    <e1Detector id="e1BikeWEJ1" lane="j1wj1_1" pos="20" freq="60" file="../outputs/e1_bike_we_j1.xml" />
+    <e1Detector id="e1BikeEWJ3" lane="j3ej3_1" pos="20" freq="60" file="../outputs/e1_bike_ew_j3.xml" vTypes="bikeCommuter bikeEbike bikeSport bikeCargo" />
+    <e1Detector id="e1BikeRingWE" lane="cScE_0" pos="4" freq="60" file="../outputs/e1_bike_ring_we.xml" />
+    <e1Detector id="e1BikeRingEW" lane="cNcW_0" pos="3" freq="60" file="../outputs/e1_bike_ring_ew.xml" />
+    <e1Detector id="e1CarWEJ1" lane="j1wj1_2" pos="20" freq="60" file="../outputs/e1_car_we_j1.xml" />
+    <e1Detector id="e1CarEWJ3" lane="j3ej3_2" pos="20" freq="60" file="../outputs/e1_car_ew_j3.xml" />
+    <laneAreaDetector id="e2BikeQueueJ1W" lane="j1wj1_1" pos="0" length="31.57" freq="60" file="../outputs/e2_bike_queue_j1w.xml" />
+    <laneAreaDetector id="e2BikeQueueJ3E" lane="j3ej3_1" pos="0" length="27.67" freq="60" file="../outputs/e2_bike_queue_j3e.xml" vTypes="bikeCommuter bikeEbike bikeSport bikeCargo" />
+    <laneAreaDetector id="e2BikeYieldCW" lane="cWcS_0" pos="0" length="16.90" freq="60" file="../outputs/e2_bike_yield_cw.xml" />
+    <laneAreaDetector id="e2BikeYieldCE" lane="cEcN_0" pos="0" length="16.90" freq="60" file="../outputs/e2_bike_yield_ce.xml" />
+    <laneAreaDetector id="e2CarQueueJ1W" lane="j1wj1_2" pos="0" length="31.57" freq="60" file="../outputs/e2_car_queue_j1w.xml" />
+    <laneAreaDetector id="e2CarQueueJ3E" lane="j3ej3_2" pos="0" length="27.67" freq="60" file="../outputs/e2_car_queue_j3e.xml" />
+</additional>

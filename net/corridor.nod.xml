@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<nodes>
+    <node id="cw" x="0.00" y="0.00" type="priority" fringe="outer" />
+    <node id="w15" x="300.00" y="0.00" type="priority" />
+    <node id="j1w" x="410.00" y="0.00" type="priority" />
+    <node id="j1" x="450.00" y="0.00" type="traffic_light" tl="tlsJ1" />
+    <node id="j1e" x="490.00" y="0.00" type="priority" />
+    <node id="aW" x="864.00" y="0.00" type="priority" radius="2.50" />
+    <node id="aE" x="936.00" y="0.00" type="priority" radius="2.50" />
+    <node id="aN" x="900.00" y="50.00" type="priority" radius="2.50" />
+    <node id="aS" x="900.00" y="-50.00" type="priority" radius="2.50" />
+    <node id="rW" x="889.25" y="0.00" type="priority" radius="2.50" />
+    <node id="rE" x="910.75" y="0.00" type="priority" radius="2.50" />
+    <node id="rN" x="900.00" y="10.75" type="priority" radius="2.50" />
+    <node id="rS" x="900.00" y="-10.75" type="priority" radius="2.50" />
+    <node id="cW" x="882.25" y="0.00" type="priority" radius="2.50" />
+    <node id="cE" x="917.75" y="0.00" type="priority" radius="2.50" />
+    <node id="cN" x="900.00" y="17.75" type="priority" radius="2.50" />
+    <node id="cS" x="900.00" y="-17.75" type="priority" radius="2.50" />
+    <node id="pW" x="879.00" y="0.00" type="priority" radius="2.50" />
+    <node id="pE" x="921.00" y="0.00" type="priority" radius="2.50" />
+    <node id="pN" x="900.00" y="21.00" type="priority" radius="2.50" />
+    <node id="pS" x="900.00" y="-21.00" type="priority" radius="2.50" />
+    <node id="j3w" x="1310.00" y="0.00" type="unregulated" />
+    <node id="j3" x="1350.00" y="0.00" type="traffic_light" tl="tlsJ3" />
+    <node id="j3e" x="1390.00" y="0.00" type="unregulated" />
+    <node id="e15" x="1500.00" y="0.00" type="priority" />
+    <node id="ce" x="1800.00" y="0.00" type="priority" fringe="outer" />
+    <node id="n2" x="900.00" y="320.00" type="priority" fringe="outer" />
+    <node id="s2" x="900.00" y="-320.00" type="priority" fringe="outer" />
+    <node id="n1" x="450.00" y="260.00" type="priority" fringe="outer" />
+    <node id="s1" x="450.00" y="-260.00" type="priority" fringe="outer" />
+    <node id="n3" x="1350.00" y="260.00" type="priority" fringe="outer" />
+    <node id="s3" x="1350.00" y="-260.00" type="priority" fringe="outer" />
+    <node id="gW" x="300.00" y="165.00" type="priority" fringe="outer" />
+    <node id="g450" x="450.00" y="165.00" type="priority" />
+    <node id="gM" x="900.00" y="165.00" type="priority" />
+    <node id="g1350" x="1350.00" y="165.00" type="priority" />
+    <node id="gE" x="1500.00" y="165.00" type="priority" fringe="outer" />
+</nodes>

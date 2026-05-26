@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<types>
+    <type id="v15Main" priority="5" numLanes="1" speed="13.89" width="3.20" sidewalkWidth="2.40" bikeLaneWidth="2.10" />
+    <type id="v15Side" priority="4" numLanes="1" speed="8.33" width="3.00" sidewalkWidth="2.20" bikeLaneWidth="1.80" />
+    <type id="v20Combined" priority="2" numLanes="1" speed="4.17" width="2.90" allow="bicycle pedestrian" />
+    <type id="v30Weave" priority="5" numLanes="1" speed="8.33" width="3.20" sidewalkWidth="2.40" bikeLaneWidth="2.10" />
+    <type id="v30Combined" priority="5" numLanes="2" speed="8.33" width="3.25" sidewalkWidth="2.40" />
+    <type id="v32Approach" priority="5" numLanes="1" speed="8.33" width="3.20" sidewalkWidth="2.00" bikeLaneWidth="2.10" />
+    <type id="v32MotorApproach" priority="5" numLanes="1" speed="8.33" width="3.25" allow="passenger bus taxi delivery emergency" />
+    <type id="v32Circle" priority="6" numLanes="1" speed="5.56" width="3.25" allow="passenger bus taxi delivery emergency" />
+    <type id="v32Cycle" priority="2" numLanes="1" speed="5.56" width="2.50" allow="bicycle" />
+    <type id="v32PedRing" priority="1" numLanes="1" speed="1.39" width="2.00" allow="pedestrian" />
+</types>

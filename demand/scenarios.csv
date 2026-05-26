@@ -1,0 +1,7 @@
+scenario,label_lv,bike_lane_width_m,car_lane_width_m,car_vph,bike_vph,ped_vph,min_gap_lat,lateral_resolution,seeds
+base,Bāze,2.10,3.25,680,520,180,0.35,0.20,1
+narrow_v15,Šaurā V15,1.70,3.25,680,520,180,0.42,0.20,1
+wide_red,Platā sarkanā josla,2.25,3.20,680,560,180,0.35,0.20,1
+bike_max,Veloplūsmas maksimums,2.10,3.20,600,820,220,0.35,0.20,1
+car_pressure,Auto spiediens,2.00,3.35,920,520,180,0.40,0.20,1
+v20_peak,V20 pīķis,2.10,3.25,620,620,360,0.35,0.20,1

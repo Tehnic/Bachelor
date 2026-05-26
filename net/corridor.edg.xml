@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<edges>
+    <edge id="cww15" from="cw" to="w15" type="v15Main" spreadType="center" />
+    <edge id="w15cw" from="w15" to="cw" type="v15Main" spreadType="center" />
+    <edge id="w15j1w" from="w15" to="j1w" type="v15Main" spreadType="center" />
+    <edge id="j1ww15" from="j1w" to="w15" type="v15Main" spreadType="center" />
+    <edge id="j1wj1" from="j1w" to="j1" type="v30Weave" spreadType="center" />
+    <edge id="j1j1w" from="j1" to="j1w" type="v30Weave" spreadType="center" />
+    <edge id="j1j1e" from="j1" to="j1e" type="v30Weave" spreadType="center" />
+    <edge id="j1ej1" from="j1e" to="j1" type="v30Weave" spreadType="center" />
+    <edge id="j1eaW" from="j1e" to="aW" type="v15Main" spreadType="center" />
+    <edge id="aWj1e" from="aW" to="j1e" type="v15Main" spreadType="center" />
+    <edge id="aWcW" from="aW" to="cW" type="v32Cycle" spreadType="center" shape="869.00,-4.30 878.25,-3.40 881.05,-1.80" />
+    <edge id="cWaW" from="cW" to="aW" type="v32Cycle" spreadType="center" shape="881.05,1.80 878.25,3.40 869.00,4.30" />
+    <edge id="aWpW" from="aW" to="pW" type="v32PedRing" spreadType="center" shape="869.00,-6.55 874.00,-5.20 878.00,-2.60" />
+    <edge id="pWaW" from="pW" to="aW" type="v32PedRing" spreadType="center" shape="878.00,2.60 874.00,5.20 869.00,6.55" />
+    <edge id="aWrW" from="aW" to="rW" type="v32Circle" spreadType="center" />
+    <edge id="rWaW" from="rW" to="aW" type="v32Circle" spreadType="center" />
+    <edge id="rWrS" from="rW" to="rS" type="v32Circle" spreadType="center" shape="889.30,-0.99 889.43,-1.98 889.66,-2.94 889.98,-3.88 890.38,-4.79 890.86,-5.66 891.42,-6.48 892.06,-7.24 892.76,-7.94 893.52,-8.58 894.34,-9.14 895.21,-9.62 896.12,-10.02 897.06,-10.34 898.02,-10.57 899.01,-10.70" />
+    <edge id="rSrE" from="rS" to="rE" type="v32Circle" spreadType="center" shape="900.99,-10.70 901.98,-10.57 902.94,-10.34 903.88,-10.02 904.79,-9.62 905.66,-9.14 906.48,-8.58 907.24,-7.94 907.94,-7.24 908.58,-6.48 909.14,-5.66 909.62,-4.79 910.02,-3.88 910.34,-2.94 910.57,-1.98 910.70,-0.99" />
+    <edge id="rErN" from="rE" to="rN" type="v32Circle" spreadType="center" shape="910.70,0.99 910.57,1.98 910.34,2.94 910.02,3.88 909.62,4.79 909.14,5.66 908.58,6.48 907.94,7.24 907.24,7.94 906.48,8.58 905.66,9.14 904.79,9.62 903.88,10.02 902.94,10.34 901.98,10.57 900.99,10.70" />
+    <edge id="rNrW" from="rN" to="rW" type="v32Circle" spreadType="center" shape="899.01,10.70 898.02,10.57 897.06,10.34 896.12,10.02 895.21,9.62 894.34,9.14 893.52,8.58 892.76,7.94 892.06,7.24 891.42,6.48 890.86,5.66 890.38,4.79 889.98,3.88 889.66,2.94 889.43,1.98 889.30,0.99" />
+    <edge id="j3waE" from="j3w" to="aE" type="v15Main" spreadType="center" />
+    <edge id="aEj3w" from="aE" to="j3w" type="v15Main" spreadType="center" />
+    <edge id="aEcE" from="aE" to="cE" type="v32Cycle" spreadType="center" shape="931.00,4.30 921.75,3.40 918.95,1.80" />
+    <edge id="cEaE" from="cE" to="aE" type="v32Cycle" spreadType="center" shape="918.95,-1.80 921.75,-3.40 931.00,-4.30" />
+    <edge id="aEpE" from="aE" to="pE" type="v32PedRing" spreadType="center" shape="931.00,6.55 926.00,5.20 922.00,2.60" />
+    <edge id="pEaE" from="pE" to="aE" type="v32PedRing" spreadType="center" shape="922.00,-2.60 926.00,-5.20 931.00,-6.55" />
+    <edge id="aErE" from="aE" to="rE" type="v32Circle" spreadType="center" />
+    <edge id="rEaE" from="rE" to="aE" type="v32Circle" spreadType="center" />
+    <edge id="j3wj3" from="j3w" to="j3" type="v30Combined" spreadType="center">
+        <lane index="0" allow="passenger bicycle taxi delivery bus emergency" width="4.25" />
+        <lane index="1" disallow="pedestrian bicycle" width="3.25" />
+    </edge>
+    <edge id="j3j3w" from="j3" to="j3w" type="v15Main" spreadType="center" />
+    <edge id="j3j3e" from="j3" to="j3e" type="v15Main" spreadType="center" />
+    <edge id="j3ej3" from="j3e" to="j3" type="v30Combined" spreadType="center">
+        <lane index="0" allow="passenger bicycle taxi delivery bus emergency" width="4.25" />
+        <lane index="1" disallow="pedestrian bicycle" width="3.25" />
+    </edge>
+    <edge id="j3ee15" from="j3e" to="e15" type="v15Main" spreadType="center" />
+    <edge id="e15j3e" from="e15" to="j3e" type="v15Main" spreadType="center" />
+    <edge id="e15ce" from="e15" to="ce" type="v15Main" spreadType="center" />
+    <edge id="cee15" from="ce" to="e15" type="v15Main" spreadType="center" />
+    <edge id="n1j1" from="n1" to="j1" type="v15Side" spreadType="center" />
+    <edge id="j1n1" from="j1" to="n1" type="v15Side" spreadType="center" />
+    <edge id="s1j1" from="s1" to="j1" type="v15Side" spreadType="center" />
+    <edge id="j1s1" from="j1" to="s1" type="v15Side" spreadType="center" />
+    <edge id="n3j3" from="n3" to="j3" type="v15Side" spreadType="center" />
+    <edge id="j3n3" from="j3" to="n3" type="v15Side" spreadType="center" />
+    <edge id="s3j3" from="s3" to="j3" type="v15Side" spreadType="center" />
+    <edge id="j3s3" from="j3" to="s3" type="v15Side" spreadType="center" />
+    <edge id="n2aN" from="n2" to="aN" type="v15Main" spreadType="center" />
+    <edge id="aNn2" from="aN" to="n2" type="v15Main" spreadType="center" />
+    <edge id="n2cN" from="aN" to="cN" type="v32Cycle" spreadType="center" shape="895.70,45.00 898.00,19.75" />
+    <edge id="cNn2" from="cN" to="aN" type="v32Cycle" spreadType="center" shape="902.00,19.75 904.30,45.00" />
+    <edge id="n2pN" from="aN" to="pN" type="v32PedRing" spreadType="center" shape="893.45,45.00 897.60,23.00" />
+    <edge id="pNn2" from="pN" to="aN" type="v32PedRing" spreadType="center" shape="902.40,23.00 906.55,45.00" />
+    <edge id="aNrN" from="aN" to="rN" type="v32Circle" spreadType="center" />
+    <edge id="rNaN" from="rN" to="aN" type="v32Circle" spreadType="center" />
+    <edge id="s2aS" from="s2" to="aS" type="v15Main" spreadType="center" />
+    <edge id="aSs2" from="aS" to="s2" type="v15Main" spreadType="center" />
+    <edge id="s2cS" from="aS" to="cS" type="v32Cycle" spreadType="center" shape="904.30,-45.00 902.00,-19.75" />
+    <edge id="cSs2" from="cS" to="aS" type="v32Cycle" spreadType="center" shape="898.00,-19.75 895.70,-45.00" />
+    <edge id="s2pS" from="aS" to="pS" type="v32PedRing" spreadType="center" shape="906.55,-45.00 902.40,-23.00" />
+    <edge id="pSs2" from="pS" to="aS" type="v32PedRing" spreadType="center" shape="897.60,-23.00 893.45,-45.00" />
+    <edge id="aSrS" from="aS" to="rS" type="v32Circle" spreadType="center" />
+    <edge id="rSaS" from="rS" to="aS" type="v32Circle" spreadType="center" />
+    <edge id="cWcS" from="cW" to="cS" type="v32Cycle" spreadType="center" shape="882.33,-1.64 882.55,-3.26 882.93,-4.86 883.45,-6.41 884.11,-7.91 884.91,-9.34 885.84,-10.70 886.88,-11.96 888.04,-13.12 889.30,-14.16 890.66,-15.09 892.09,-15.89 893.59,-16.55 895.14,-17.07 896.74,-17.45 898.36,-17.67" />
+    <edge id="cScE" from="cS" to="cE" type="v32Cycle" spreadType="center" shape="901.64,-17.67 903.26,-17.45 904.86,-17.07 906.41,-16.55 907.91,-15.89 909.34,-15.09 910.70,-14.16 911.96,-13.12 913.12,-11.96 914.16,-10.70 915.09,-9.34 915.89,-7.91 916.55,-6.41 917.07,-4.86 917.45,-3.26 917.67,-1.64" />
+    <edge id="cEcN" from="cE" to="cN" type="v32Cycle" spreadType="center" shape="917.67,1.64 917.45,3.26 917.07,4.86 916.55,6.41 915.89,7.91 915.09,9.34 914.16,10.70 913.12,11.96 911.96,13.12 910.70,14.16 909.34,15.09 907.91,15.89 906.41,16.55 904.86,17.07 903.26,17.45 901.64,17.67" />
+    <edge id="cNcW" from="cN" to="cW" type="v32Cycle" spreadType="center" shape="898.36,17.67 896.74,17.45 895.14,17.07 893.59,16.55 892.09,15.89 890.66,15.09 889.30,14.16 888.04,13.12 886.88,11.96 885.84,10.70 884.91,9.34 884.11,7.91 883.45,6.41 882.93,4.86 882.55,3.26 882.33,1.64" />
+    <edge id="pWpS" from="pW" to="pS" type="v32PedRing" spreadType="center" shape="879.09,-1.94 879.36,-3.86 879.80,-5.75 880.42,-7.59 881.20,-9.36 882.15,-11.06 883.24,-12.66 884.48,-14.15 885.85,-15.52 887.34,-16.76 888.94,-17.85 890.64,-18.80 892.41,-19.58 894.25,-20.20 896.14,-20.64 898.06,-20.91" />
+    <edge id="pSpW" from="pS" to="pW" type="v32PedRing" spreadType="center" shape="898.06,-20.91 896.14,-20.64 894.25,-20.20 892.41,-19.58 890.64,-18.80 888.94,-17.85 887.34,-16.76 885.85,-15.52 884.48,-14.15 883.24,-12.66 882.15,-11.06 881.20,-9.36 880.42,-7.59 879.80,-5.75 879.36,-3.86 879.09,-1.94" />
+    <edge id="pSpE" from="pS" to="pE" type="v32PedRing" spreadType="center" shape="901.94,-20.91 903.86,-20.64 905.75,-20.20 907.59,-19.58 909.36,-18.80 911.06,-17.85 912.66,-16.76 914.15,-15.52 915.52,-14.15 916.76,-12.66 917.85,-11.06 918.80,-9.36 919.58,-7.59 920.20,-5.75 920.64,-3.86 920.91,-1.94" />
+    <edge id="pEpS" from="pE" to="pS" type="v32PedRing" spreadType="center" shape="920.91,-1.94 920.64,-3.86 920.20,-5.75 919.58,-7.59 918.80,-9.36 917.85,-11.06 916.76,-12.66 915.52,-14.15 914.15,-15.52 912.66,-16.76 911.06,-17.85 909.36,-18.80 907.59,-19.58 905.75,-20.20 903.86,-20.64 901.94,-20.91" />
+    <edge id="pEpN" from="pE" to="pN" type="v32PedRing" spreadType="center" shape="920.91,1.94 920.64,3.86 920.20,5.75 919.58,7.59 918.80,9.36 917.85,11.06 916.76,12.66 915.52,14.15 914.15,15.52 912.66,16.76 911.06,17.85 909.36,18.80 907.59,19.58 905.75,20.20 903.86,20.64 901.94,20.91" />
+    <edge id="pNpE" from="pN" to="pE" type="v32PedRing" spreadType="center" shape="901.94,20.91 903.86,20.64 905.75,20.20 907.59,19.58 909.36,18.80 911.06,17.85 912.66,16.76 914.15,15.52 915.52,14.15 916.76,12.66 917.85,11.06 918.80,9.36 919.58,7.59 920.20,5.75 920.64,3.86 920.91,1.94" />
+    <edge id="pNpW" from="pN" to="pW" type="v32PedRing" spreadType="center" shape="898.06,20.91 896.14,20.64 894.25,20.20 892.41,19.58 890.64,18.80 888.94,17.85 887.34,16.76 885.85,15.52 884.48,14.15 883.24,12.66 882.15,11.06 881.20,9.36 880.42,7.59 879.80,5.75 879.36,3.86 879.09,1.94" />
+    <edge id="pWpN" from="pW" to="pN" type="v32PedRing" spreadType="center" shape="879.09,1.94 879.36,3.86 879.80,5.75 880.42,7.59 881.20,9.36 882.15,11.06 883.24,12.66 884.48,14.15 885.85,15.52 887.34,16.76 888.94,17.85 890.64,18.80 892.41,19.58 894.25,20.20 896.14,20.64 898.06,20.91" />
+    <edge id="gWg450" from="gW" to="g450" type="v20Combined" spreadType="center" />
+    <edge id="g450gW" from="g450" to="gW" type="v20Combined" spreadType="center" />
+    <edge id="g450gM" from="g450" to="gM" type="v20Combined" spreadType="center" />
+    <edge id="gMg450" from="gM" to="g450" type="v20Combined" spreadType="center" />
+    <edge id="gMg1350" from="gM" to="g1350" type="v20Combined" spreadType="center" />
+    <edge id="g1350gM" from="g1350" to="gM" type="v20Combined" spreadType="center" />
+    <edge id="g1350gE" from="g1350" to="gE" type="v20Combined" spreadType="center" />
+    <edge id="gEg1350" from="gE" to="g1350" type="v20Combined" spreadType="center" />
+    <edge id="g450n1" from="g450" to="n1" type="v20Combined" spreadType="center" />
+    <edge id="n1g450" from="n1" to="g450" type="v20Combined" spreadType="center" />
+    <edge id="gMn2" from="gM" to="n2" type="v20Combined" spreadType="center" />
+    <edge id="n2gM" from="n2" to="gM" type="v20Combined" spreadType="center" />
+    <edge id="g1350n3" from="g1350" to="n3" type="v20Combined" spreadType="center" />
+    <edge id="n3g1350" from="n3" to="g1350" type="v20Combined" spreadType="center" />
+</edges>

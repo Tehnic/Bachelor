@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<additional>
+    <poly id="combinedBikeTransitionJ3WE" type="combined_bike_transition" color="175,30,30,200" fill="true" layer="5" shape="1292.00,-5.35 1305.84,-5.35 1308.25,-5.68 1309.83,-6.41 1311.42,-7.15 1313.83,-7.48 1341.50,-7.50 1346.57,-7.16 1350.00,-6.43 1353.44,-5.69 1358.50,-5.35 1386.16,-5.35 1386.16,-3.25 1358.50,-3.25 1353.44,-3.59 1350.00,-4.33 1346.57,-5.06 1341.50,-5.75 1313.83,-5.75 1311.42,-5.05 1309.83,-4.31 1308.25,-3.58 1305.84,-3.25 1292.00,-3.25" />
+    <poly id="combinedBikeTransitionJ3EW" type="combined_bike_transition" color="175,30,30,200" fill="true" layer="5" shape="1313.84,5.35 1341.50,5.35 1346.56,5.69 1350.00,6.43 1353.43,7.16 1358.50,7.50 1386.17,7.48 1388.58,7.15 1390.17,6.41 1391.75,5.68 1394.16,5.35 1408.00,5.35 1408.00,3.25 1394.16,3.25 1391.75,3.58 1390.17,4.31 1388.58,5.05 1386.17,5.75 1358.50,5.75 1353.43,5.06 1350.00,4.33 1346.56,3.59 1341.50,3.25 1313.84,3.25" />
+    <poly id="combinedDashJ3WE01" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1292.00,-5.83 1293.20,-5.83 1293.20,-5.67 1292.00,-5.67" />
+    <poly id="combinedDashJ3WE02" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1294.00,-5.83 1295.20,-5.83 1295.20,-5.67 1294.00,-5.67" />
+    <poly id="combinedDashJ3WE03" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1296.00,-5.83 1297.20,-5.83 1297.20,-5.67 1296.00,-5.67" />
+    <poly id="combinedDashJ3WE04" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1298.00,-5.83 1299.20,-5.83 1299.20,-5.67 1298.00,-5.67" />
+    <poly id="combinedDashJ3WE05" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1300.00,-5.83 1301.20,-5.83 1301.20,-5.67 1300.00,-5.67" />
+    <poly id="combinedDashJ3WE06" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1302.00,-5.83 1303.20,-5.83 1303.20,-5.67 1302.00,-5.67" />
+    <poly id="combinedDashJ3WE07" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1304.00,-5.83 1305.20,-5.83 1305.20,-5.67 1304.00,-5.67" />
+    <poly id="combinedDashJ3WE08" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1306.00,-5.83 1307.20,-5.83 1307.20,-5.67 1306.00,-5.67" />
+    <poly id="combinedDashJ3WE09" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1308.00,-5.83 1309.20,-5.83 1309.20,-5.67 1308.00,-5.67" />
+    <poly id="combinedDashJ3WE10" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1310.00,-5.83 1311.20,-5.83 1311.20,-5.67 1310.00,-5.67" />
+    <poly id="combinedDashJ3WE11" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1312.00,-5.83 1313.20,-5.83 1313.20,-5.67 1312.00,-5.67" />
+    <poly id="combinedDashJ3WE12" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1314.00,-5.83 1315.20,-5.83 1315.20,-5.67 1314.00,-5.67" />
+    <poly id="combinedDashJ3WE13" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1316.00,-5.83 1317.20,-5.83 1317.20,-5.67 1316.00,-5.67" />
+    <poly id="combinedDashJ3WE14" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1318.00,-5.83 1319.20,-5.83 1319.20,-5.67 1318.00,-5.67" />
+    <poly id="combinedDashJ3WE15" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1320.00,-5.83 1321.20,-5.83 1321.20,-5.67 1320.00,-5.67" />
+    <poly id="combinedDashJ3WE16" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1322.00,-5.83 1323.20,-5.83 1323.20,-5.67 1322.00,-5.67" />
+    <poly id="combinedDashJ3WE17" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1324.00,-5.83 1325.20,-5.83 1325.20,-5.67 1324.00,-5.67" />
+    <poly id="combinedDashJ3WE18" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1326.00,-5.83 1327.20,-5.83 1327.20,-5.67 1326.00,-5.67" />
+    <poly id="combinedDashJ3WE19" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1328.00,-5.83 1329.20,-5.83 1329.20,-5.67 1328.00,-5.67" />
+    <poly id="combinedDashJ3WE20" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1330.00,-5.83 1331.20,-5.83 1331.20,-5.67 1330.00,-5.67" />
+    <poly id="combinedDashJ3WE21" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1332.00,-5.83 1333.20,-5.83 1333.20,-5.67 1332.00,-5.67" />
+    <poly id="combinedDashJ3WE22" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1334.00,-5.83 1335.20,-5.83 1335.20,-5.67 1334.00,-5.67" />
+    <poly id="combinedDashJ3WE23" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1336.00,-5.83 1337.20,-5.83 1337.20,-5.67 1336.00,-5.67" />
+    <poly id="combinedDashJ3WE24" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1338.00,-5.83 1339.20,-5.83 1339.20,-5.67 1338.00,-5.67" />
+    <poly id="combinedDashJ3WE25" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1340.00,-5.83 1341.20,-5.83 1341.20,-5.67 1340.00,-5.67" />
+    <poly id="combinedDashJ3WE26" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1342.00,-5.83 1343.20,-5.83 1343.20,-5.67 1342.00,-5.67" />
+    <poly id="combinedDashJ3WE27" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1344.00,-5.83 1345.20,-5.83 1345.20,-5.67 1344.00,-5.67" />
+    <poly id="combinedDashJ3WE28" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1346.00,-5.83 1347.20,-5.83 1347.20,-5.67 1346.00,-5.67" />
+    <poly id="combinedDashJ3WE29" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1348.00,-5.83 1349.20,-5.83 1349.20,-5.67 1348.00,-5.67" />
+    <poly id="combinedDashJ3EW01" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1350.00,5.67 1351.20,5.67 1351.20,5.83 1350.00,5.83" />
+    <poly id="combinedDashJ3EW02" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1352.00,5.67 1353.20,5.67 1353.20,5.83 1352.00,5.83" />
+    <poly id="combinedDashJ3EW03" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1354.00,5.67 1355.20,5.67 1355.20,5.83 1354.00,5.83" />
+    <poly id="combinedDashJ3EW04" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1356.00,5.67 1357.20,5.67 1357.20,5.83 1356.00,5.83" />
+    <poly id="combinedDashJ3EW05" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1358.00,5.67 1359.20,5.67 1359.20,5.83 1358.00,5.83" />
+    <poly id="combinedDashJ3EW06" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1360.00,5.67 1361.20,5.67 1361.20,5.83 1360.00,5.83" />
+    <poly id="combinedDashJ3EW07" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1362.00,5.67 1363.20,5.67 1363.20,5.83 1362.00,5.83" />
+    <poly id="combinedDashJ3EW08" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1364.00,5.67 1365.20,5.67 1365.20,5.83 1364.00,5.83" />
+    <poly id="combinedDashJ3EW09" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1366.00,5.67 1367.20,5.67 1367.20,5.83 1366.00,5.83" />
+    <poly id="combinedDashJ3EW10" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1368.00,5.67 1369.20,5.67 1369.20,5.83 1368.00,5.83" />
+    <poly id="combinedDashJ3EW11" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1370.00,5.67 1371.20,5.67 1371.20,5.83 1370.00,5.83" />
+    <poly id="combinedDashJ3EW12" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1372.00,5.67 1373.20,5.67 1373.20,5.83 1372.00,5.83" />
+    <poly id="combinedDashJ3EW13" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1374.00,5.67 1375.20,5.67 1375.20,5.83 1374.00,5.83" />
+    <poly id="combinedDashJ3EW14" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1376.00,5.67 1377.20,5.67 1377.20,5.83 1376.00,5.83" />
+    <poly id="combinedDashJ3EW15" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1378.00,5.67 1379.20,5.67 1379.20,5.83 1378.00,5.83" />
+    <poly id="combinedDashJ3EW16" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1380.00,5.67 1381.20,5.67 1381.20,5.83 1380.00,5.83" />
+    <poly id="combinedDashJ3EW17" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1382.00,5.67 1383.20,5.67 1383.20,5.83 1382.00,5.83" />
+    <poly id="combinedDashJ3EW18" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1384.00,5.67 1385.20,5.67 1385.20,5.83 1384.00,5.83" />
+    <poly id="combinedDashJ3EW19" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1386.00,5.67 1387.20,5.67 1387.20,5.83 1386.00,5.83" />
+    <poly id="combinedDashJ3EW20" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1388.00,5.67 1389.20,5.67 1389.20,5.83 1388.00,5.83" />
+    <poly id="combinedDashJ3EW21" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1390.00,5.67 1391.20,5.67 1391.20,5.83 1390.00,5.83" />
+    <poly id="combinedDashJ3EW22" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1392.00,5.67 1393.20,5.67 1393.20,5.83 1392.00,5.83" />
+    <poly id="combinedDashJ3EW23" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1394.00,5.67 1395.20,5.67 1395.20,5.83 1394.00,5.83" />
+    <poly id="combinedDashJ3EW24" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1396.00,5.67 1397.20,5.67 1397.20,5.83 1396.00,5.83" />
+    <poly id="combinedDashJ3EW25" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1398.00,5.67 1399.20,5.67 1399.20,5.83 1398.00,5.83" />
+    <poly id="combinedDashJ3EW26" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1400.00,5.67 1401.20,5.67 1401.20,5.83 1400.00,5.83" />
+    <poly id="combinedDashJ3EW27" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1402.00,5.67 1403.20,5.67 1403.20,5.83 1402.00,5.83" />
+    <poly id="combinedDashJ3EW28" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1404.00,5.67 1405.20,5.67 1405.20,5.83 1404.00,5.83" />
+    <poly id="combinedDashJ3EW29" type="combined_lane_stripe" color="245,245,245,230" fill="true" layer="6" shape="1406.00,5.67 1407.20,5.67 1407.20,5.83 1406.00,5.83" />
+    <poly id="roundaboutCentralIsland" type="central_island_green" color="52,128,62,190" fill="true" layer="7" shape="906.00,0.00 905.93,0.94 905.71,1.85 905.35,2.72 904.85,3.53 904.24,4.24 903.53,4.85 902.72,5.35 901.85,5.71 900.94,5.93 900.00,6.00 899.06,5.93 898.15,5.71 897.28,5.35 896.47,4.85 895.76,4.24 895.15,3.53 894.65,2.72 894.29,1.85 894.07,0.94 894.00,0.00 894.07,-0.94 894.29,-1.85 894.65,-2.72 895.15,-3.53 895.76,-4.24 896.47,-4.85 897.28,-5.35 898.15,-5.71 899.06,-5.93 900.00,-6.00 900.94,-5.93 901.85,-5.71 902.72,-5.35 903.53,-4.85 904.24,-4.24 904.85,-3.53 905.35,-2.72 905.71,-1.85 905.93,-0.94" />
+</additional>

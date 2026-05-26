@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-25T15:20:24.959719+02:00 by Eclipse SUMO sumo 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="config/../net/corridor.net.xml"/>
+        <route-files value="config/../demand/generated_car_pressure.rou.xml"/>
+        <additional-files value="config/../outputs/car_pressure_seed001/detectors.add.xml,config/../additional/visual.add.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="config/../outputs/car_pressure_seed001/queue.xml"/>
+        <summary-output value="config/../outputs/car_pressure_seed001/summary.xml"/>
+        <tripinfo-output value="config/../outputs/car_pressure_seed001/tripinfo.xml"/>
+        <personinfo-output value="config/../outputs/car_pressure_seed001/personinfo.xml"/>
+        <lanechange-output value="config/../outputs/car_pressure_seed001/lanechange.xml"/>
+        <collision-output value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\collisions.xml"/>
+        <statistic-output value="config/../outputs/car_pressure_seed001/statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="14400"/>
+        <step-length value="0.20"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <lateral-resolution value="0.20"/>
+        <ignore-route-errors value="false"/>
+        <collision.action value="warn"/>
+        <time-to-teleport value="-1"/>
+        <pedestrian.model value="striping"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <xml-validation value="never"/>
+        <aggregate-warnings value="1"/>
+        <message-log value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\sumo_messages.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <ssm_device>
+        <device.ssm.probability value="1"/>
+        <device.ssm.measures value="TTC PET DRAC"/>
+        <device.ssm.thresholds value="3.0 5.0 3.0"/>
+        <device.ssm.range value="50"/>
+        <device.ssm.file value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\ssm.xml"/>
+        <device.ssm.write-positions value="true"/>
+    </ssm_device>
+
+    <traci_server>
+        <remote-port value="38514"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<collisions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/collision_file.xsd">
+    <collision time="730.40" type="sharedLane" lane="gMg450_0" pos="2.77" collider="bikeParkEW.33" victim="pedV20EW.11" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="1.47" victimSpeed="0.00" colliderFront="893.04,167.30" colliderBack="894.84,167.30" victimFront="892.83,166.98" victimBack="892.83,166.98"/>
+    <collision time="973.80" type="sharedLane" lane="g450gM_0" pos="2.93" collider="bikeParkWE.52" victim="pedV20WE.29" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="1.35" victimSpeed="0.00" colliderFront="457.16,162.70" colliderBack="455.36,162.70" victimFront="457.33,163.02" victimBack="457.33,163.02"/>
+    <collision time="1050.00" type="sharedLane" lane="gMg1350_0" pos="3.24" collider="bikeParkWE.49" victim="pedV20WE.19" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.47" victimSpeed="0.00" colliderFront="908.61,162.70" colliderBack="906.81,162.70" victimFront="907.64,163.14" victimBack="907.64,163.14"/>
+    <collision time="1217.20" type="collision" lane="j3ej3_1" pos="0.09" collider="turnEWtoN3.28" victim="bikeEW.165" colliderType="carUrban" victimType="bikeEbike" colliderSpeed="3.23" victimSpeed="4.70" colliderFront="1386.07,5.36" colliderBack="1390.35,3.32" victimFront="1385.77,5.94" victimBack="1387.61,6.96"/>
+    <collision time="1810.40" type="collision" lane="j3ej3_1" pos="0.58" collider="turnEWtoN3.41" victim="bikeEW.249" colliderType="carUrban" victimType="bikeCargo" colliderSpeed="3.45" victimSpeed="4.76" colliderFront="1385.58,5.36" colliderBack="1389.99,3.69" victimFront="1383.60,6.48" victimBack="1385.80,6.48"/>
+    <collision time="1937.00" type="collision" lane="j3ej3_1" pos="0.07" collider="turnEWtoN3.45" victim="bikeEW.267" colliderType="carUrban" victimType="bikeCommuter" colliderSpeed="1.64" victimSpeed="4.13" colliderFront="1386.09,5.36" colliderBack="1390.37,3.30" victimFront="1384.11,5.95" victimBack="1385.91,5.95"/>
+    <collision time="2049.40" type="sharedLane" lane="g450gM_0" pos="256.15" collider="bikeParkWE.108" victim="pedV20WE.59" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.91" victimSpeed="1.44" colliderFront="710.31,163.83" colliderBack="708.51,163.83" victimFront="710.55,163.40" victimBack="710.55,163.40"/>
+    <collision time="2128.60" type="junction" lane=":aW_5_0" pos="3.02" collider="bikeEW.280" victim="bikeEW.265" colliderType="bikeCommuter" victimType="bikeCargo" colliderSpeed="1.37" victimSpeed="0.28" colliderFront="868.90,4.97" colliderBack="870.70,4.82" victimFront="866.81,4.33" victimBack="869.00,4.26"/>
+    <collision time="2325.00" type="sharedLane" lane="g450gW_0" pos="4.28" collider="bikeParkEW.114" victim="pedV20EW.52" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.74" victimSpeed="1.40" colliderFront="439.72,167.17" colliderBack="441.52,167.17" victimFront="441.32,166.60" victimBack="441.32,166.60"/>
+    <collision time="2354.80" type="sharedLane" lane="gMg1350_0" pos="9.69" collider="bikeParkWE.123" victim="pedV20WE.60" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="2.04" victimSpeed="0.00" colliderFront="914.14,163.23" colliderBack="912.34,163.23" victimFront="914.09,163.66" victimBack="914.09,163.66"/>
+    <collision time="2651.80" type="sharedLane" lane="g1350gE_0" pos="6.35" collider="bikeParkWE.133" victim="pedV20WE.63" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.18" victimSpeed="0.00" colliderFront="1362.20,162.70" colliderBack="1360.40,162.70" victimFront="1360.75,163.14" victimBack="1360.75,163.14"/>
+    <collision time="3126.40" type="sharedLane" lane="gMg1350_0" pos="5.76" collider="bikeParkWE.165" victim="pedV20WE.88" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="2.77" victimSpeed="1.36" colliderFront="911.50,162.84" colliderBack="909.70,162.84" victimFront="910.16,163.40" victimBack="910.16,163.40"/>
+    <collision time="3300.00" type="sharedLane" lane="g450gM_0" pos="2.34" collider="bikeParkWE.181" victim="pedV20WE.106" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.40" victimSpeed="0.00" colliderFront="457.02,162.70" colliderBack="455.22,162.70" victimFront="456.74,163.02" victimBack="456.74,163.02"/>
+    <collision time="3519.40" type="sharedLane" lane="gMg450_0" pos="5.39" collider="bikeParkEW.187" victim="pedV20EW.102" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="1.86" victimSpeed="0.00" colliderFront="890.30,166.97" colliderBack="892.10,166.97" victimFront="890.21,166.47" victimBack="890.21,166.47"/>
+    <collision time="3525.40" type="sharedLane" lane="gMg450_0" pos="25.00" collider="bikeParkEW.187" victim="pedV20EW.103" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.98" victimSpeed="1.59" colliderFront="870.85,166.09" colliderBack="872.65,166.09" victimFront="870.60,166.60" victimBack="870.60,166.60"/>
+    <collision time="3626.00" type="sharedLane" lane="g1350gE_0" pos="53.18" collider="bikeParkWE.187" victim="pedV20WE.97" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="0.89" victimSpeed="0.00" colliderFront="1407.45,163.53" colliderBack="1405.65,163.53" victimFront="1407.58,163.53" victimBack="1407.58,163.53"/>
+    <collision time="3996.20" type="sharedLane" lane="g450gW_0" pos="2.21" collider="bikeParkEW.208" victim="pedV20EW.106" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.44" victimSpeed="0.00" colliderFront="443.03,167.30" colliderBack="444.83,167.30" victimFront="443.39,166.98" victimBack="443.39,166.98"/>
+    <collision time="4167.60" type="sharedLane" lane="gMg1350_0" pos="3.48" collider="bikeParkWE.223" victim="pedV20WE.122" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.30" victimSpeed="0.00" colliderFront="908.11,162.70" colliderBack="906.31,162.70" victimFront="907.88,163.02" victimBack="907.88,163.02"/>
+    <collision time="4833.20" type="sharedLane" lane="gMg450_0" pos="2.69" collider="bikeParkEW.260" victim="pedV20EW.144" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="3.08" victimSpeed="0.00" colliderFront="892.66,166.96" colliderBack="894.46,166.96" victimFront="892.91,166.47" victimBack="892.91,166.47"/>
+    <collision time="5490.60" type="sharedLane" lane="g450gW_0" pos="61.58" collider="bikeParkEW.291" victim="pedV20EW.156" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="4.66" victimSpeed="0.00" colliderFront="383.29,166.17" colliderBack="385.09,166.17" victimFront="384.02,166.73" victimBack="384.02,166.73"/>
+    <collision time="5551.60" type="sharedLane" lane="g1350gM_0" pos="7.36" collider="bikeParkEW.306" victim="pedV20EW.180" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.09" victimSpeed="0.00" colliderFront="1338.48,167.46" colliderBack="1340.28,167.46" victimFront="1338.24,167.11" victimBack="1338.24,167.11"/>
+    <collision time="5896.60" type="sharedLane" lane="g450gW_0" pos="3.41" collider="bikeParkEW.311" victim="pedV20EW.171" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.22" victimSpeed="1.37" colliderFront="442.49,167.17" colliderBack="444.29,167.17" victimFront="442.19,166.60" victimBack="442.19,166.60"/>
+    <collision time="6087.40" type="sharedLane" lane="g450gM_0" pos="5.82" collider="bikeParkWE.336" victim="pedV20WE.199" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="4.06" victimSpeed="0.00" colliderFront="461.78,162.70" colliderBack="459.98,162.70" victimFront="460.22,163.14" victimBack="460.22,163.14"/>
+    <collision time="6754.20" type="sharedLane" lane="g1350gE_0" pos="9.82" collider="bikeParkWE.362" victim="pedV20WE.194" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.91" victimSpeed="0.00" colliderFront="1364.22,163.03" colliderBack="1362.42,163.03" victimFront="1364.22,163.53" victimBack="1364.22,163.53"/>
+    <collision time="7040.60" type="collision" lane="j3ej3_1" pos="0.29" collider="turnEWtoN3.155" victim="bikeEW.1006" colliderType="carUrban" victimType="bikeCommuter" colliderSpeed="3.42" victimSpeed="4.61" colliderFront="1385.87,5.36" colliderBack="1390.20,3.47" victimFront="1384.39,5.95" victimBack="1386.21,7.07"/>
+    <collision time="7815.20" type="sharedLane" lane="g450gW_0" pos="7.57" collider="bikeParkEW.420" victim="pedV20EW.233" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="4.15" victimSpeed="0.00" colliderFront="438.14,167.46" colliderBack="439.94,167.46" victimFront="438.03,167.11" victimBack="438.03,167.11"/>
+    <collision time="7993.60" type="sharedLane" lane="g450gM_0" pos="7.38" collider="bikeParkWE.442" victim="pedV20WE.262" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="2.86" victimSpeed="0.00" colliderFront="461.60,162.54" colliderBack="459.80,162.54" victimFront="461.78,162.89" victimBack="461.78,162.89"/>
+    <collision time="8077.60" type="sharedLane" lane="gMg450_0" pos="4.04" collider="bikeParkEW.441" victim="pedV20EW.252" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="1.83" victimSpeed="1.23" colliderFront="891.42,167.16" colliderBack="893.22,167.16" victimFront="891.56,166.60" victimBack="891.56,166.60"/>
+    <collision time="8213.00" type="sharedLane" lane="g1350gM_0" pos="2.02" collider="bikeParkEW.454" victim="pedV20EW.270" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.39" victimSpeed="0.00" colliderFront="1343.53,167.30" colliderBack="1345.33,167.30" victimFront="1343.58,166.98" victimBack="1343.58,166.98"/>
+    <collision time="8467.40" type="sharedLane" lane="g450gM_0" pos="3.44" collider="bikeParkWE.468" victim="pedV20WE.278" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.61" victimSpeed="0.00" colliderFront="458.75,162.70" colliderBack="456.95,162.70" victimFront="457.84,163.14" victimBack="457.84,163.14"/>
+    <collision time="8499.20" type="side" lane=":aE_4_0" pos="1.76" collider="bikeWE.1203" victim="bikeWE.1199" colliderType="bikeEbike" victimType="bikeCargo" colliderSpeed="4.26" victimSpeed="0.99" colliderFront="929.82,-4.93" colliderBack="928.04,-4.76" victimFront="931.15,-4.27" victimBack="928.96,-4.09"/>
+    <collision time="9060.60" type="sharedLane" lane="g1350gE_0" pos="5.56" collider="bikeParkWE.488" victim="pedV20WE.274" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="2.75" victimSpeed="0.00" colliderFront="1360.03,163.04" colliderBack="1358.23,163.04" victimFront="1359.96,163.53" victimBack="1359.96,163.53"/>
+    <collision time="9591.00" type="sharedLane" lane="g1350gE_0" pos="6.97" collider="bikeParkWE.517" victim="pedV20WE.292" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.27" victimSpeed="0.00" colliderFront="1361.48,162.70" colliderBack="1359.68,162.70" victimFront="1361.37,163.02" victimBack="1361.37,163.02"/>
+    <collision time="9780.80" type="sharedLane" lane="gMg450_0" pos="3.58" collider="bikeParkEW.534" victim="pedV20EW.312" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="1.93" victimSpeed="0.00" colliderFront="892.03,166.86" colliderBack="893.83,166.86" victimFront="892.02,166.47" victimBack="892.02,166.47"/>
+    <collision time="9922.80" type="collision" lane="j3ej3_1" pos="0.33" collider="bikeEW.1420" victim="turnEWtoN3.215" colliderType="bikeCargo" victimType="carUrban" colliderSpeed="3.98" victimSpeed="7.72" colliderFront="1385.83,6.48" colliderBack="1388.22,7.40" victimFront="1381.79,5.36" victimBack="1386.41,5.34"/>
+    <collision time="10134.40" type="sharedLane" lane="g1350gM_0" pos="108.07" collider="bikeParkEW.559" victim="pedV20EW.332" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.63" victimSpeed="1.44" colliderFront="1236.87,167.17" colliderBack="1238.67,167.17" victimFront="1237.53,166.60" victimBack="1237.53,166.60"/>
+    <collision time="10154.80" type="sharedLane" lane="g1350gM_0" pos="137.38" collider="bikeParkEW.560" victim="pedV20EW.332" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="3.88" victimSpeed="0.00" colliderFront="1208.40,166.30" colliderBack="1210.20,166.30" victimFront="1208.22,165.83" victimBack="1208.22,165.83"/>
+    <collision time="10194.40" type="side" lane=":aE_4_0" pos="1.44" collider="bikeWE.1444" victim="bikeWE.1442" colliderType="bikeCommuter" victimType="bikeCargo" colliderSpeed="3.11" victimSpeed="2.13" colliderFront="929.49,-5.03" colliderBack="927.71,-4.87" victimFront="931.62,-4.51" victimBack="929.42,-4.33"/>
+    <collision time="10398.20" type="sharedLane" lane="g450gM_0" pos="47.00" collider="bikeParkWE.575" victim="pedV20WE.342" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="2.95" victimSpeed="0.00" colliderFront="501.70,163.23" colliderBack="499.90,163.23" victimFront="501.40,163.66" victimBack="501.40,163.66"/>
+    <collision time="10441.40" type="sharedLane" lane="gMg1350_0" pos="378.57" collider="bikeParkWE.567" victim="pedV20WE.324" colliderType="bikeCargo" victimType="pedAdult" colliderSpeed="3.03" victimSpeed="1.27" colliderFront="1284.95,163.45" colliderBack="1282.75,163.45" victimFront="1282.97,162.77" victimBack="1282.97,162.77"/>
+    <collision time="10761.80" type="sharedLane" lane="g1350gM_0" pos="2.07" collider="bikeParkEW.596" victim="pedV20EW.355" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.87" victimSpeed="0.00" colliderFront="1343.31,167.30" colliderBack="1345.11,167.30" victimFront="1343.53,166.98" victimBack="1343.53,166.98"/>
+    <collision time="11012.20" type="collision" lane="j3ej3_1" pos="0.53" collider="turnEWtoN3.238" victim="bikeEW.1582" colliderType="carUrban" victimType="bikeSport" colliderSpeed="2.29" victimSpeed="4.71" colliderFront="1385.63,5.36" colliderBack="1390.03,3.65" victimFront="1384.80,6.08" victimBack="1386.62,7.18"/>
+    <collision time="11167.20" type="sharedLane" lane="gMg450_0" pos="7.02" collider="bikeParkEW.611" victim="pedV20EW.356" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.11" victimSpeed="0.00" colliderFront="888.56,167.30" colliderBack="890.36,167.30" victimFront="888.58,166.98" victimBack="888.58,166.98"/>
+    <collision time="11173.40" type="sharedLane" lane="gMg450_0" pos="13.11" collider="bikeParkEW.612" victim="pedV20EW.356" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="1.36" victimSpeed="0.00" colliderFront="882.75,166.30" colliderBack="884.55,166.30" victimFront="882.49,166.86" victimBack="882.49,166.86"/>
+    <collision time="11452.60" type="collision" lane="j3ej3_1" pos="1.23" collider="turnEWtoN3.247" victim="bikeEW.1647" colliderType="carUrban" victimType="bikeSport" colliderSpeed="5.78" victimSpeed="8.26" colliderFront="1384.93,5.36" colliderBack="1389.48,4.17" victimFront="1384.36,6.08" victimBack="1386.19,7.20"/>
+    <collision time="11476.80" type="sharedLane" lane="gMg450_0" pos="438.92" collider="bikeParkEW.624" victim="pedV20EW.357" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="4.30" victimSpeed="1.39" colliderFront="456.57,166.02" colliderBack="458.37,166.02" victimFront="456.68,166.60" victimBack="456.68,166.60"/>
+    <collision time="11566.20" type="sharedLane" lane="gMg450_0" pos="20.38" collider="bikeParkEW.634" victim="pedV20EW.365" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="4.35" victimSpeed="1.08" colliderFront="875.21,167.16" colliderBack="877.01,167.16" victimFront="875.22,166.60" victimBack="875.22,166.60"/>
+    <collision time="11710.40" type="collision" lane="j3ej3_1" pos="0.70" collider="turnEWtoN3.252" victim="bikeEW.1681" colliderType="carUrban" victimType="bikeCommuter" colliderSpeed="3.36" victimSpeed="5.66" colliderFront="1385.46,5.36" colliderBack="1389.90,3.78" victimFront="1383.51,6.36" victimBack="1385.31,6.35"/>
+    <collision time="12033.60" type="sharedLane" lane="g450gW_0" pos="40.49" collider="bikeParkEW.653" victim="pedV20EW.365" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="4.02" victimSpeed="0.00" colliderFront="403.62,166.18" colliderBack="405.42,166.18" victimFront="405.11,166.73" victimBack="405.11,166.73"/>
+    <collision time="12085.00" type="collision" lane="j3ej3_1" pos="0.57" collider="turnEWtoN3.260" victim="bikeEW.1735" colliderType="carUrban" victimType="bikeEbike" colliderSpeed="3.18" victimSpeed="4.79" colliderFront="1385.59,5.36" colliderBack="1389.99,3.69" victimFront="1385.56,5.94" victimBack="1387.40,6.98"/>
+    <collision time="12149.60" type="sharedLane" lane="g450gM_0" pos="4.31" collider="bikeParkWE.673" victim="pedV20WE.400" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.88" victimSpeed="0.00" colliderFront="459.04,162.70" colliderBack="457.24,162.70" victimFront="458.71,163.02" victimBack="458.71,163.02"/>
+    <collision time="12181.40" type="sharedLane" lane="gMg450_0" pos="2.29" collider="bikeParkEW.669" victim="pedV20EW.392" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.48" victimSpeed="0.00" colliderFront="893.56,167.46" colliderBack="895.36,167.46" victimFront="893.31,167.11" victimBack="893.31,167.11"/>
+    <collision time="12201.60" type="sharedLane" lane="gMg1350_0" pos="4.58" collider="bikeParkWE.670" victim="pedV20WE.392" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="2.12" victimSpeed="1.43" colliderFront="908.73,162.84" colliderBack="906.93,162.84" victimFront="908.98,163.40" victimBack="908.98,163.40"/>
+    <collision time="12289.20" type="sharedLane" lane="g450gW_0" pos="3.50" collider="bikeParkEW.669" victim="pedV20EW.384" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="1.91" victimSpeed="0.00" colliderFront="440.50,166.86" colliderBack="442.30,166.86" victimFront="442.10,166.48" victimBack="442.10,166.48"/>
+    <collision time="12616.40" type="collision" lane="j3ej3_1" pos="0.39" collider="bikeEW.1811" victim="turnEWtoN3.271" colliderType="bikeCommuter" victimType="carUrban" colliderSpeed="1.92" victimSpeed="2.62" colliderFront="1385.77,6.35" colliderBack="1387.65,7.37" victimFront="1385.75,5.36" victimBack="1390.11,3.56"/>
+    <collision time="12806.40" type="sharedLane" lane="g1350gM_0" pos="2.97" collider="bikeParkEW.709" victim="pedV20EW.423" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.59" victimSpeed="0.00" colliderFront="1341.51,167.30" colliderBack="1343.31,167.30" victimFront="1342.63,166.86" victimBack="1342.63,166.86"/>
+    <collision time="12919.60" type="sharedLane" lane="g1350gM_0" pos="154.88" collider="bikeParkEW.713" victim="pedV20EW.423" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="4.01" victimSpeed="0.00" colliderFront="1190.82,166.97" colliderBack="1192.62,166.97" victimFront="1190.72,166.47" victimBack="1190.72,166.47"/>
+    <collision time="12922.60" type="sharedLane" lane="g1350gM_0" pos="157.59" collider="bikeParkEW.714" victim="pedV20EW.423" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="4.48" victimSpeed="1.45" colliderFront="1187.54,166.52" colliderBack="1189.34,166.52" victimFront="1188.01,165.96" victimBack="1188.01,165.96"/>
+    <collision time="13005.60" type="sharedLane" lane="g1350gE_0" pos="9.92" collider="bikeParkWE.706" victim="pedV20WE.400" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="1.32" victimSpeed="1.04" colliderFront="1365.91,162.83" colliderBack="1364.11,162.83" victimFront="1364.32,163.40" victimBack="1364.32,163.40"/>
+    <collision time="13067.20" type="collision" lane="j3ej3_1" pos="24.37" collider="bikeEW.1878" victim="turnEWtoN3.280" colliderType="bikeEbike" victimType="carUrban" colliderSpeed="1.02" victimSpeed="0.73" colliderFront="1361.79,5.95" colliderBack="1363.59,5.95" victimFront="1357.26,5.30" victimBack="1361.87,5.23"/>
+    <collision time="13162.60" type="sharedLane" lane="g450gW_0" pos="2.00" collider="bikeParkEW.718" victim="pedV20EW.410" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.53" victimSpeed="0.00" colliderFront="443.30,167.30" colliderBack="445.10,167.30" victimFront="443.60,166.98" victimBack="443.60,166.98"/>
+    <collision time="13338.40" type="collision" lane="j3ej3_1" pos="0.29" collider="bikeEW.1916" victim="turnEWtoN3.286" colliderType="bikeCommuter" victimType="carUrban" colliderSpeed="4.86" victimSpeed="4.24" colliderFront="1385.87,5.95" colliderBack="1387.76,6.95" victimFront="1385.78,5.32" victimBack="1390.11,3.51"/>
+    <collision time="13350.20" type="sharedLane" lane="g450gM_0" pos="3.95" collider="bikeParkWE.739" victim="pedV20WE.441" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="2.38" victimSpeed="0.00" colliderFront="458.86,163.64" colliderBack="457.06,163.64" victimFront="458.35,163.91" victimBack="458.35,163.91"/>
+    <collision time="13483.20" type="sharedLane" lane="g450gM_0" pos="2.74" collider="bikeParkWE.747" victim="pedV20WE.446" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="3.94" victimSpeed="0.00" colliderFront="458.46,162.70" colliderBack="456.66,162.70" victimFront="457.14,163.14" victimBack="457.14,163.14"/>
+    <collision time="13796.40" type="sharedLane" lane="gMg450_0" pos="6.83" collider="bikeParkEW.758" victim="pedV20EW.446" colliderType="bikeEbike" victimType="pedAdult" colliderSpeed="2.62" victimSpeed="1.50" colliderFront="888.33,167.16" colliderBack="890.13,167.16" victimFront="888.77,166.60" victimBack="888.77,166.60"/>
+    <collision time="13808.60" type="sharedLane" lane="g450gM_0" pos="6.73" collider="bikeParkWE.765" victim="pedV20WE.455" colliderType="bikeSport" victimType="pedAdult" colliderSpeed="2.66" victimSpeed="0.00" colliderFront="460.87,162.54" colliderBack="459.07,162.54" victimFront="461.13,162.89" victimBack="461.13,162.89"/>
+    <collision time="14068.80" type="sharedLane" lane="g1350gM_0" pos="262.51" collider="bikeParkEW.775" victim="pedV20EW.457" colliderType="bikeCommuter" victimType="pedAdult" colliderSpeed="3.56" victimSpeed="1.25" colliderFront="1081.87,166.15" colliderBack="1083.67,166.15" victimFront="1083.09,166.60" victimBack="1083.09,166.60"/>
+</collisions>

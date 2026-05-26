@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-25T15:50:15.044561+02:00 by Eclipse SUMO sumo 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="config/../net/corridor.net.xml"/>
+        <route-files value="config/../demand/generated_v20_peak.rou.xml"/>
+        <additional-files value="config/../outputs/v20_peak_seed001/detectors.add.xml,config/../additional/visual.add.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="config/../outputs/v20_peak_seed001/queue.xml"/>
+        <summary-output value="config/../outputs/v20_peak_seed001/summary.xml"/>
+        <tripinfo-output value="config/../outputs/v20_peak_seed001/tripinfo.xml"/>
+        <personinfo-output value="config/../outputs/v20_peak_seed001/personinfo.xml"/>
+        <lanechange-output value="config/../outputs/v20_peak_seed001/lanechange.xml"/>
+        <collision-output value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\v20_peak_seed001\collisions.xml"/>
+        <statistic-output value="config/../outputs/v20_peak_seed001/statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="14400"/>
+        <step-length value="0.20"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <lateral-resolution value="0.20"/>
+        <ignore-route-errors value="false"/>
+        <collision.action value="warn"/>
+        <time-to-teleport value="-1"/>
+        <pedestrian.model value="striping"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <xml-validation value="never"/>
+        <aggregate-warnings value="1"/>
+        <message-log value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\v20_peak_seed001\sumo_messages.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <ssm_device>
+        <device.ssm.probability value="1"/>
+        <device.ssm.measures value="TTC PET DRAC"/>
+        <device.ssm.thresholds value="3.0 5.0 3.0"/>
+        <device.ssm.range value="50"/>
+        <device.ssm.file value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\v20_peak_seed001\ssm.xml"/>
+        <device.ssm.write-positions value="true"/>
+    </ssm_device>
+
+    <traci_server>
+        <remote-port value="6157"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="16433.77" clockEnd="17345.11" clockDuration="911.33" traciDuration="36.02" realTimeFactor="15.80" vehicleUpdatesPerSecond="25025.59" personUpdatesPerSecond="14989.19" begin="0.00" end="14400.00" duration="14400.00"/>
+    <vehicles loaded="16436" inserted="15440" running="313" waiting="996"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="200" emergencyStops="0" emergencyBraking="1814"/>
+    <persons loaded="7480" running="194" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="7494" routeLength="1266.37" speed="6.80" duration="244.46" waitingTime="85.19" timeLoss="134.78" departDelay="534.50" departDelayWaiting="-1.00" totalTravelTime="1831971.60" totalDepartDelay="4006286.23"/>
+    <bikeTripStatistics count="7633" routeLength="1650.84" speed="4.73" duration="350.01" waitingTime="17.18" timeLoss="47.96" departDelay="0.10" totalTravelTime="2671652.40"/>
+    <pedestrianStatistics number="7286" routeLength="441.62" duration="365.53" timeLoss="47.30"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

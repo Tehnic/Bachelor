@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<connections>
+    <connection from="aEcE" to="cEcN" />
+    <connection from="aEpE" to="pEpN" />
+    <connection from="aEpE" to="pEpS" />
+    <connection from="aErE" to="rErN" />
+    <connection from="aNrN" to="rNrW" />
+    <connection from="aSrS" to="rSrE" />
+    <connection from="aWcW" to="cWcS" />
+    <connection from="aWpW" to="pWpN" />
+    <connection from="aWpW" to="pWpS" />
+    <connection from="aWrW" to="rWrS" />
+    <connection from="cEcN" to="cNcW" />
+    <connection from="cNcW" to="cWaW" />
+    <connection from="cScE" to="cEaE" />
+    <connection from="cScE" to="cEcN" />
+    <connection from="cWcS" to="cScE" />
+    <connection from="cee15" to="e15j3e" />
+    <connection from="cww15" to="w15j1w" />
+    <connection from="g1350gM" to="gMg450" />
+    <connection from="g1350gM" to="gMn2" />
+    <connection from="g1350n3" to="n3j3" />
+    <connection from="g450gM" to="gMg1350" />
+    <connection from="g450gM" to="gMn2" />
+    <connection from="g450n1" to="n1j1" />
+    <connection from="gEg1350" to="g1350gM" />
+    <connection from="gEg1350" to="g1350n3" />
+    <connection from="gMg1350" to="g1350gE" />
+    <connection from="gMg1350" to="g1350n3" />
+    <connection from="gMg450" to="g450gW" />
+    <connection from="gMg450" to="g450n1" />
+    <connection from="gMn2" to="n2aN" />
+    <connection from="gMn2" to="n2gM" />
+    <connection from="gWg450" to="g450gM" />
+    <connection from="gWg450" to="g450n1" />
+    <connection from="j1ej1" to="j1j1w" />
+    <connection from="j1ej1" to="j1n1" />
+    <connection from="j1ej1" to="j1s1" />
+    <connection from="j1j1w" to="j1ww15" />
+    <connection from="j1n1" to="n1g450" />
+    <connection from="j1wj1" to="j1j1e" />
+    <connection from="j1wj1" to="j1n1" />
+    <connection from="j1wj1" to="j1s1" />
+    <connection from="j1ww15" to="w15cw" />
+    <connection from="j3ee15" to="e15ce" />
+    <connection from="j3j3e" to="j3ee15" />
+    <connection from="j3n3" to="n3g1350" />
+    <connection from="n1g450" to="g450gM" />
+    <connection from="n1g450" to="g450gW" />
+    <connection from="n1j1" to="j1j1e" />
+    <connection from="n1j1" to="j1j1w" />
+    <connection from="n1j1" to="j1s1" />
+    <connection from="n2cN" to="cNcW" />
+    <connection from="n2gM" to="gMg1350" />
+    <connection from="n2gM" to="gMg450" />
+    <connection from="n2pN" to="pNpE" />
+    <connection from="n2pN" to="pNpW" />
+    <connection from="n3g1350" to="g1350gE" />
+    <connection from="n3g1350" to="g1350gM" />
+    <connection from="pEpN" to="pNpW" />
+    <connection from="pEpS" to="pSpW" />
+    <connection from="pEpS" to="pSs2" />
+    <connection from="pNpE" to="pEpS" />
+    <connection from="pNpW" to="pWaW" />
+    <connection from="pNpW" to="pWpS" />
+    <connection from="pSpE" to="pEpN" />
+    <connection from="pSpE" to="pEpS" />
+    <connection from="pSpW" to="pWpN" />
+    <connection from="pWpN" to="pNpE" />
+    <connection from="pWpN" to="pNpW" />
+    <connection from="pWpS" to="pSpE" />
+    <connection from="pWpS" to="pSpW" />
+    <connection from="rErN" to="rNaN" />
+    <connection from="rErN" to="rNrW" />
+    <connection from="rNrW" to="rWaW" />
+    <connection from="rNrW" to="rWrS" />
+    <connection from="rSrE" to="rEaE" />
+    <connection from="rSrE" to="rErN" />
+    <connection from="rWrS" to="rSaS" />
+    <connection from="rWrS" to="rSrE" />
+    <connection from="s1j1" to="j1j1e" />
+    <connection from="s1j1" to="j1j1w" />
+    <connection from="s1j1" to="j1n1" />
+    <connection from="s2cS" to="cScE" />
+    <connection from="s2pS" to="pSpE" />
+    <connection from="s2pS" to="pSpW" />
+    <connection from="w15j1w" to="j1wj1" />
+    <connection from="aEj3w" to="j3wj3" fromLane="0" toLane="0" />
+    <connection from="aEj3w" to="j3wj3" fromLane="1" toLane="1" />
+    <connection from="aEj3w" to="j3wj3" fromLane="2" toLane="1" />
+    <connection from="aEj3w" to="j3wj3" fromLane="2" toLane="2" />
+    <connection from="j3wj3" to="j3j3e" fromLane="0" toLane="0" />
+    <connection from="j3wj3" to="j3j3e" fromLane="1" toLane="1" />
+    <connection from="j3wj3" to="j3j3e" fromLane="2" toLane="2" />
+    <connection from="j3wj3" to="j3s3" fromLane="1" toLane="1" />
+    <connection from="j3wj3" to="j3s3" fromLane="1" toLane="2" />
+    <connection from="j3wj3" to="j3n3" fromLane="2" toLane="2" />
+    <connection from="e15j3e" to="j3ej3" fromLane="1" toLane="1" />
+    <connection from="e15j3e" to="j3ej3" fromLane="2" toLane="1" />
+    <connection from="e15j3e" to="j3ej3" fromLane="2" toLane="2" />
+    <connection from="j3ej3" to="j3j3w" fromLane="0" toLane="0" />
+    <connection from="j3ej3" to="j3j3w" fromLane="1" toLane="1" />
+    <connection from="j3ej3" to="j3j3w" fromLane="2" toLane="2" />
+    <connection from="j3ej3" to="j3n3" fromLane="1" toLane="1" />
+    <connection from="j3ej3" to="j3n3" fromLane="1" toLane="2" />
+    <connection from="j3ej3" to="j3s3" fromLane="2" toLane="2" />
+    <connection from="n3j3" to="j3j3e" fromLane="0" toLane="0" />
+    <connection from="n3j3" to="j3j3w" fromLane="0" toLane="0" />
+    <connection from="n3j3" to="j3j3e" fromLane="1" toLane="1" />
+    <connection from="n3j3" to="j3s3" fromLane="1" toLane="1" />
+    <connection from="n3j3" to="j3j3w" fromLane="1" toLane="1" />
+    <connection from="n3j3" to="j3j3e" fromLane="2" toLane="2" />
+    <connection from="n3j3" to="j3s3" fromLane="2" toLane="2" />
+    <connection from="n3j3" to="j3j3w" fromLane="2" toLane="2" />
+    <connection from="s3j3" to="j3j3e" fromLane="0" toLane="0" />
+    <connection from="s3j3" to="j3j3w" fromLane="0" toLane="0" />
+    <connection from="s3j3" to="j3j3e" fromLane="1" toLane="1" />
+    <connection from="s3j3" to="j3n3" fromLane="1" toLane="1" />
+    <connection from="s3j3" to="j3j3w" fromLane="1" toLane="1" />
+    <connection from="s3j3" to="j3j3e" fromLane="2" toLane="2" />
+    <connection from="s3j3" to="j3n3" fromLane="2" toLane="2" />
+    <connection from="s3j3" to="j3j3w" fromLane="2" toLane="2" />
+    <connection from="j1j1e" to="j1eaW" fromLane="2" toLane="2" />
+    <connection from="j1j1e" to="j1eaW" fromLane="1" toLane="1" />
+    <connection from="j1j1e" to="j1eaW" fromLane="0" toLane="0" />
+    <connection from="j1eaW" to="aWrW" fromLane="2" toLane="0" />
+    <connection from="j1eaW" to="aWcW" fromLane="1" toLane="0" />
+    <connection from="j1eaW" to="aWpW" fromLane="0" toLane="0" />
+    <connection from="rWaW" to="aWj1e" fromLane="0" toLane="2" />
+    <connection from="cWaW" to="aWj1e" fromLane="0" toLane="1" />
+    <connection from="pWaW" to="aWj1e" fromLane="0" toLane="0" />
+    <connection from="aWj1e" to="j1ej1" fromLane="2" toLane="2" />
+    <connection from="aWj1e" to="j1ej1" fromLane="1" toLane="1" />
+    <connection from="aWj1e" to="j1ej1" fromLane="0" toLane="0" />
+    <connection from="j3j3w" to="j3waE" fromLane="2" toLane="2" />
+    <connection from="j3j3w" to="j3waE" fromLane="1" toLane="1" />
+    <connection from="j3j3w" to="j3waE" fromLane="0" toLane="0" />
+    <connection from="j3waE" to="aErE" fromLane="2" toLane="0" />
+    <connection from="j3waE" to="aEcE" fromLane="1" toLane="0" />
+    <connection from="j3waE" to="aEpE" fromLane="0" toLane="0" />
+    <connection from="rEaE" to="aEj3w" fromLane="0" toLane="2" />
+    <connection from="cEaE" to="aEj3w" fromLane="0" toLane="1" />
+    <connection from="pEaE" to="aEj3w" fromLane="0" toLane="0" />
+    <connection from="n2aN" to="aNrN" fromLane="2" toLane="0" />
+    <connection from="n2aN" to="n2cN" fromLane="1" toLane="0" />
+    <connection from="n2aN" to="n2pN" fromLane="0" toLane="0" />
+    <connection from="rNaN" to="aNn2" fromLane="0" toLane="2" />
+    <connection from="cNn2" to="aNn2" fromLane="0" toLane="1" />
+    <connection from="pNn2" to="aNn2" fromLane="0" toLane="0" />
+    <connection from="aNn2" to="n2gM" fromLane="0" toLane="0" />
+    <connection from="aNn2" to="n2gM" fromLane="1" toLane="0" />
+    <connection from="s2aS" to="aSrS" fromLane="2" toLane="0" />
+    <connection from="s2aS" to="s2cS" fromLane="1" toLane="0" />
+    <connection from="s2aS" to="s2pS" fromLane="0" toLane="0" />
+    <connection from="rSaS" to="aSs2" fromLane="0" toLane="2" />
+    <connection from="cSs2" to="aSs2" fromLane="0" toLane="1" />
+    <connection from="pSs2" to="aSs2" fromLane="0" toLane="0" />
+    <crossing node="j1" edges="j1wj1 j1j1w" width="4.00" priority="true" />
+    <crossing node="j1" edges="j1j1e j1ej1" width="4.00" priority="true" />
+    <crossing node="j1" edges="n1j1 j1n1" width="4.00" priority="true" />
+    <crossing node="j1" edges="s1j1 j1s1" width="4.00" priority="true" />
+    <crossing node="j3" edges="j3wj3 j3j3w" width="4.00" priority="true" />
+    <crossing node="j3" edges="j3j3e j3ej3" width="4.00" priority="true" />
+    <crossing node="j3" edges="n3j3 j3n3" width="4.00" priority="true" />
+    <crossing node="j3" edges="s3j3 j3s3" width="4.00" priority="true" />
+</connections>

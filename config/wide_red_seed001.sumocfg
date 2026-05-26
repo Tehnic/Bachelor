@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<configuration>
+    <input>
+        <net-file value="../net/corridor.net.xml" />
+        <route-files value="../demand/generated_wide_red.rou.xml" />
+        <additional-files value="../outputs/wide_red_seed001/detectors.add.xml,../additional/visual.add.xml" />
+    </input>
+    <time>
+        <begin value="0" />
+        <end value="14400" />
+        <step-length value="0.20" />
+    </time>
+    <processing>
+        <step-method.ballistic value="true" />
+        <lateral-resolution value="0.20" />
+        <pedestrian.model value="striping" />
+        <collision.action value="warn" />
+        <time-to-teleport value="-1" />
+        <ignore-route-errors value="false" />
+        <no-step-log value="true" />
+    </processing>
+    <output>
+        <tripinfo-output value="../outputs/wide_red_seed001/tripinfo.xml" />
+        <personinfo-output value="../outputs/wide_red_seed001/personinfo.xml" />
+        <summary-output value="../outputs/wide_red_seed001/summary.xml" />
+        <queue-output value="../outputs/wide_red_seed001/queue.xml" />
+        <lanechange-output value="../outputs/wide_red_seed001/lanechange.xml" />
+        <statistic-output value="../outputs/wide_red_seed001/statistics.xml" />
+    </output>
+    <report>
+        <verbose value="false" />
+        <duration-log.statistics value="true" />
+        <xml-validation value="never" />
+    </report>
+    <random_number>
+        <seed value="1" />
+    </random_number>
+</configuration>

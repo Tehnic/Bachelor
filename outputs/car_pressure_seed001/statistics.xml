@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-05-25T15:20:24.960022+02:00 by Eclipse SUMO sumo 1.26.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="config/../net/corridor.net.xml"/>
+        <route-files value="config/../demand/generated_car_pressure.rou.xml"/>
+        <additional-files value="config/../outputs/car_pressure_seed001/detectors.add.xml,config/../additional/visual.add.xml"/>
+    </input>
+
+    <output>
+        <queue-output value="config/../outputs/car_pressure_seed001/queue.xml"/>
+        <summary-output value="config/../outputs/car_pressure_seed001/summary.xml"/>
+        <tripinfo-output value="config/../outputs/car_pressure_seed001/tripinfo.xml"/>
+        <personinfo-output value="config/../outputs/car_pressure_seed001/personinfo.xml"/>
+        <lanechange-output value="config/../outputs/car_pressure_seed001/lanechange.xml"/>
+        <collision-output value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\collisions.xml"/>
+        <statistic-output value="config/../outputs/car_pressure_seed001/statistics.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="14400"/>
+        <step-length value="0.20"/>
+    </time>
+
+    <processing>
+        <step-method.ballistic value="true"/>
+        <lateral-resolution value="0.20"/>
+        <ignore-route-errors value="false"/>
+        <collision.action value="warn"/>
+        <time-to-teleport value="-1"/>
+        <pedestrian.model value="striping"/>
+    </processing>
+
+    <report>
+        <verbose value="false"/>
+        <xml-validation value="never"/>
+        <aggregate-warnings value="1"/>
+        <message-log value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\sumo_messages.log"/>
+        <duration-log.statistics value="true"/>
+        <no-step-log value="true"/>
+    </report>
+
+    <ssm_device>
+        <device.ssm.probability value="1"/>
+        <device.ssm.measures value="TTC PET DRAC"/>
+        <device.ssm.thresholds value="3.0 5.0 3.0"/>
+        <device.ssm.range value="50"/>
+        <device.ssm.file value="C:\Users\dvoje\Desktop\RTU\bachelor\sumo model\outputs\car_pressure_seed001\ssm.xml"/>
+        <device.ssm.write-positions value="true"/>
+    </ssm_device>
+
+    <traci_server>
+        <remote-port value="38514"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="1"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <performance clockBegin="14643.69" clockEnd="16368.71" clockDuration="1725.02" traciDuration="42.70" realTimeFactor="8.35" vehicleUpdatesPerSecond="18273.97" personUpdatesPerSecond="3953.93" begin="0.00" end="14400.00" duration="14400.00"/>
+    <vehicles loaded="19336" inserted="15869" running="453" waiting="3467"/>
+    <teleports total="0" jam="0" yield="0" wrongLane="0"/>
+    <safety collisions="67" emergencyStops="0" emergencyBraking="1132"/>
+    <persons loaded="3740" running="97" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="9019" routeLength="1199.16" speed="4.34" duration="437.56" waitingTime="205.51" timeLoss="332.34" departDelay="1293.40" departDelayWaiting="-1.00" totalTravelTime="3946390.60" totalDepartDelay="11665547.36"/>
+    <bikeTripStatistics count="6397" routeLength="1650.50" speed="4.77" duration="347.30" waitingTime="16.34" timeLoss="45.23" departDelay="0.06" totalTravelTime="2221705.00"/>
+    <pedestrianStatistics number="3643" routeLength="441.44" duration="364.67" timeLoss="46.48"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>
